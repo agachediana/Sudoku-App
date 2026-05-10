@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_light">#F5F5F5</color>
+    <color name="surface_light">#FFFFFF</color>
+
+    <color name="gray_button_bg">#BDBDBD</color>
+    <color name="gray_button_selected">#757575</color>
+
+    <color name="grid_line_soft">#888888</color>
+    <color name="grid_line_bold">#000000</color>
+    <color name="cell_highlight_related">#E3F2FD</color>
+    <color name="cell_highlight_selected">#BBDEFB</color>
+    <color name="accent_purple">#9B59B6</color>
+    <color name="text_primary_light">#000000</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <color name="background_dark">#F5F5F5</color>
+    <color name="surface_dark">#FFFFFF</color>
+    <color name="surface_elevated">#E0E0E0</color>
+    <color name="divider">#D6D6D6</color>
+
+    <color name="text_primary">#111827</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_disabled">#9CA3AF</color>
+
+    <color name="accent_blue">#3498DB</color>
+    <color name="accent_green">#2ECC71</color>
+    <color name="accent_orange">#F39C12</color>
+    <color name="accent_red">#E74C3C</color>
+
+    <color name="tab_bg">#E0E0E0</color>
+    <color name="tab_text">#111827</color>
+    <color name="pad_text">#FFFFFF</color>
+
+    <color name="board_bg">#FFFFFF</color>
+    <color name="grid_thick">#000000</color>
+    <color name="grid_thin">#888888</color>
+    <color name="cell_selected">#BBDEFB</color>
+    <color name="cell_related">#E3F2FD</color>
+    <color name="text_given">#000000</color>
+    <color name="error_bg">#E74C3C</color>
+    <color name="error_text">#FFFFFF</color>
+
+    <color name="tab_selected">#BDBDBD</color>
+
+    <color name="nav_selected">#9B59B6</color>
+    <color name="nav_unselected">#999999</color>
+
+    <color name="colorPrimary">#9B59B6</color>
+    <color name="colorPrimaryVariant">#7D3C98</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#3498DB</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorBackground">#F5F5F5</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorError">#E74C3C</color>
+    <color name="colorOnBackground">#111827</color>
+    <color name="colorOnSurface">#111827</color>
+    <color name="colorOnError">#FFFFFF</color>
+</resources>
